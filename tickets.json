@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "user": "john",
+        "issue": "WiFi not working",
+        "priority": "High",
+        "status": "Resolved"
+    }
+]

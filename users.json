@@ -1,0 +1,6 @@
+{
+    "john": {
+        "password": "abcd",
+        "locked": true
+    }
+}
